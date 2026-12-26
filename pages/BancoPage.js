@@ -2,8 +2,8 @@ export class BancoPage {
   constructor(page) {
     this.page = page; 
     this.botaoBancoQA = page.getByTestId('module-btn-banking');
-    this.campoDeposito = page.getByTestId('deposit-amount');
-    this.botaoAdicionarSaldo = page.getByTestId('deposit-submit');
+    this.campoDeposito = page.getByLabel('Valor do depósito');
+    this.botaoAdicionarSaldo = page.getByRole('button', {name: 'Adicionar saldo'});
     this.mensagemConfirmacao = page.getByTestId('banking-feedback');
     
   }
